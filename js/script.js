@@ -7,7 +7,7 @@
 
 // ==================== DATA KONTAK & PAKET TRIP ====================
 const CONTACTS = {
-  adminWa: '6282238857600' // TODO: Ganti dengan nomor WhatsApp admin aktif sebelum publikasi
+  adminWa: '6281248437451' // TODO: Ganti dengan nomor WhatsApp admin aktif sebelum publikasi
 };
 
 const PACKAGE_SHOWCASES = {
