@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kampung Wisata Andamata — Fakfak</title>
+  <link rel="icon" type="image/png" href="asset/logo-web-andamata.png" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN & Konfigurasi Warna/Font -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+
+  <!-- Stylesheet Kustom -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="antialiased selection:bg-sand-gold/25 selection:text-ocean-deep">
+
+  <!-- ==================== STICKY NAVBAR (BRAND + 8 LOGO MITRA + 2 MENU) ==================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-ocean-deep/75 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between gap-2 sm:gap-3 h-16 sm:h-20">
+        <!-- Brand Logo Kiri -->
+        <a href="#hero" class="flex items-center gap-2 sm:gap-3 group focus:outline-none min-w-0 flex-1 lg:flex-initial">
+          <img src="asset/logo-web-andamata.png" alt="Logo Kampung Wisata Andamata Fakfak" class="logo-web-glow h-12 w-12 sm:h-14 sm:w-14 rounded-full object-contain bg-white p-1 shrink-0 ring-2 ring-white/90 shadow-md" />
+          <div class="leading-tight min-w-0 max-w-[90px] sm:max-w-none">
+            <span class="block text-white font-extrabold tracking-wide text-[9px] sm:text-sm leading-tight sm:whitespace-nowrap">Kampung Wisata Andamata</span>
+            <span class="block text-ocean-aqua/90 text-[9px] sm:text-xs font-medium tracking-wide">Papua Barat</span>
+          </div>
+        </a>
+
+        <!-- Deretan 8 Logo Mitra (Desktop — Ukuran Ringkas di Tengah Navbar) -->
+        <div class="hidden lg:flex items-center justify-center gap-2.5 xl:gap-4 px-2 min-w-0 flex-1" aria-label="Logo Mitra dan Instansi">
+          <img src="asset/mitra/logo-1-global-mangrove.svg" alt="Global Mangrove Alliance" class="logo-mitra" />
+          <img src="asset/mitra/logo-2-konservasi-indonesia.png" alt="Konservasi Indonesia" class="logo-mitra" />
+          <img src="asset/mitra/logo-3-kab-fakfak.png" alt="Kabupaten Fakfak" class="logo-mitra" />
+          <img src="asset/mitra/logo-4-papua-barat.svg" alt="Provinsi Papua Barat" class="logo-mitra" />
+          <img src="asset/mitra/logo-5-kkpd-bomberay.svg" alt="KKPD Bomberay" class="logo-mitra" />
+          <img src="asset/mitra/logo-6-fakfak-beragam.svg" alt="Fakfak Beragam Kesan" class="logo-mitra" />
+          <img src="asset/mitra/logo-7-wonderful-indonesia.svg" alt="Wonderful Indonesia" class="logo-mitra" />
+          <img src="asset/mitra/logo-8-mitra.svg" alt="Logo Mitra 8" class="logo-mitra logo-mitra-glow" />
+        </div>
+
+        <!-- Navigasi Kanan: 2 Item Menu -->
+        <nav aria-label="Menu Utama" class="flex items-center gap-1 sm:gap-3 shrink-0">
+          <a href="#paket-trip" class="px-1.5 sm:px-5 py-2 rounded-full text-[10px] sm:text-sm font-semibold text-white bg-white/10 hover:bg-ocean-turquoise transition-all border border-white/15 whitespace-nowrap">
+            Paket Trip
+          </a>
+          <a href="#kontak-person" class="px-1.5 sm:px-5 py-2 rounded-full text-[10px] sm:text-sm font-bold text-ocean-deep bg-sand-gold hover:bg-sand-hover hover:text-white transition-all shadow-md shadow-black/15 whitespace-nowrap">
+            Kontak Person
+          </a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Baris Logo Mitra Ringkas Khusus Layar HP / Tablet -->
+    <div class="lg:hidden border-t border-white/10 bg-ocean-deep/50">
+      <div class="max-w-7xl mx-auto px-4 py-1.5 flex items-center justify-start sm:justify-center gap-3 overflow-x-auto no-scrollbar">
+        <img src="asset/mitra/logo-1-global-mangrove.png" alt="Global Mangrove Alliance" class="logo-mitra-sm" />
+        <img src="asset/mitra/logo-2-konservasi-indonesia.png" alt="Konservasi Indonesia" class="logo-mitra-sm" />
+        <img src="asset/mitra/logo-3-kab-fakfak.png" alt="Kabupaten Fakfak" class="logo-mitra-sm" />
+        <img src="asset/mitra/logo-4-papua-barat.png" alt="Provinsi Papua Barat" class="logo-mitra-sm" />
+        <img src="asset/mitra/logo-5-kkpd-bomberay.png" alt="KKPD Bomberay" class="logo-mitra-sm" />
+        <img src="asset/mitra/logo-6-fakfak-beragam.png" alt="Fakfak Beragam Kesan" class="logo-mitra-sm" />
+        <img src="asset/mitra/logo-7-wonderful-indonesia.png" alt="Wonderful Indonesia" class="logo-mitra-sm" />
+        <img src="asset/mitra/logo-8-mitra.png" alt="Logo Mitra 8" class="logo-mitra-sm logo-mitra-glow" />
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 1. HERO BANNER FULL-BLEED ==================== -->
+    <section id="hero" class="relative min-h-[92vh] sm:min-h-screen flex flex-col justify-between overflow-hidden bg-ocean-deep pt-32 lg:pt-24 pb-6">
+      <!-- Gambar Latar Hero (dari folder asset/) -->
+      <div class="absolute inset-0 z-0 pointer-events-none" aria-hidden="true">
+        <img src="asset/background.png" alt="" class="media-cover" />
+        <!-- Overlay gradient agar teks kontras -->
+        <div class="absolute inset-0 bg-gradient-to-r from-ocean-deep/90 via-ocean-deep/65 to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-ocean-deep via-transparent to-ocean-deep/30"></div>
+      </div>
+
+      <!-- Konten Utama Hero -->
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full my-auto py-10 sm:py-16">
+        <div class="max-w-2xl animate-fade-up">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-ocean-aqua text-xs sm:text-sm font-semibold mb-6">
+            <span class="w-2 h-2 rounded-full bg-sand-gold animate-pulse"></span>
+            Kabupaten Fakfak &bull; Papua Barat
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.12] tracking-tight mb-5">
+            Wisata Andamata
+          </h1>
+
+          <p class="text-base sm:text-lg text-ocean-aqua/90 leading-relaxed mb-8 max-w-xl">
+            Jelajahi hutan mangrove Manggi-Manggi, situs lukisan cadas Tapuraramo, dan keunikan budaya Kampung Wisata Andamata.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3.5 sm:gap-4">
+            <a href="#paket-trip" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-sand-gold hover:bg-sand-hover text-ocean-deep hover:text-white font-bold text-sm sm:text-base transition-all shadow-xl shadow-black/25">
+              Lihat Paket Trip
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#kontak-person" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold text-sm sm:text-base border border-white/35 backdrop-blur-sm transition-all">
+              Hubungi Kontak Person
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. PENGENALAN KAMPUNG WISATA ANDAMATA ==================== -->
+    <section class="py-16 sm:py-24 bg-white relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.18em] text-ocean-turquoise mb-3">Mengenal Distrik Arguni</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-ocean-deep mb-4">
+            Alam &amp; Budaya Andamata
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Kampung Wisata Andamata menawarkan ekowisata mangrove berbasis masyarakat adat, situs lukisan cadas prasejarah, dan pengalaman budaya lokal di pesisir Teluk Berau.
+          </p>
+        </div>
+
+        <!-- Angka Kunci Andamata -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 mb-14 sm:mb-16">
+          <div class="p-6 rounded-2xl bg-ocean-mist border border-ocean-aqua text-center">
+            <p class="font-display text-3xl sm:text-4xl font-bold text-ocean-deep mb-1">Manggi-Manggi</p>
+            <p class="text-xs sm:text-sm font-semibold text-ocean-turquoise">Hutan Mangrove</p>
+            <p class="text-xs text-slate-500 mt-1">Ekowisata berbasis masyarakat adat</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-ocean-mist border border-ocean-aqua text-center">
+            <p class="font-display text-3xl sm:text-4xl font-bold text-ocean-deep mb-1">Tapuraramo</p>
+            <p class="text-xs sm:text-sm font-semibold text-ocean-turquoise">Situs Lukisan Cadas</p>
+            <p class="text-xs text-slate-500 mt-1">Cap tangan merah &amp; motif bumerang</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-ocean-mist border border-ocean-aqua text-center">
+            <p class="font-display text-3xl sm:text-4xl font-bold text-ocean-deep mb-1">5 orang</p>
+            <p class="text-xs sm:text-sm font-semibold text-ocean-turquoise">Kuota Maksimal Gua Rafifi</p>
+            <p class="text-xs text-slate-500 mt-1">Per sesi kunjungan dengan pemandu lokal</p>
+          </div>
+        </div>
+
+        <!-- Kartu Kampung Wisata Andamata -->
+        <div class="grid grid-cols-1 gap-8">
+          <article class="rounded-3xl overflow-hidden bg-white border border-slate-200/80 shadow-lg shadow-ocean-deep/5 hover:shadow-xl transition-shadow flex flex-col">
+            <div class="relative h-60 sm:h-64 bg-gradient-to-br from-ocean-deep to-ocean-turquoise overflow-hidden">
+              <img src="asset/background.png" alt="Pemandangan pesisir dan perairan Fakfak untuk Kampung Wisata Andamata" class="media-cover" loading="lazy" />
+              <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full bg-ocean-deep/80 backdrop-blur-sm text-white text-xs font-semibold">Distrik Arguni</span>
+                <span class="px-3 py-1 rounded-full bg-sand-gold text-ocean-deep text-xs font-bold">Perbup No. 71/2020</span>
+              </div>
+            </div>
+            <div class="p-6 sm:p-8 flex-1 flex flex-col">
+              <h3 class="font-display text-2xl font-bold text-ocean-deep mb-2">Kampung Wisata Andamata</h3>
+              <p class="text-sm text-slate-600 mb-5 leading-relaxed">
+                Ekowisata mangrove berbasis masyarakat adat yang memadukan bentang karst Taman Pesisir Teluk Berau dengan situs prasejarah dan kearifan lokal yang lestari.
+              </p>
+              <ul class="space-y-2.5 text-sm text-slate-700 mt-auto">
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-ocean-turquoise mt-2 shrink-0"></span>
+                  <span><strong>Hutan Mangrove Manggi-Manggi</strong> &amp; tradisi <em>sasi</em> adat <strong>Kerakera</strong></span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-ocean-turquoise mt-2 shrink-0"></span>
+                  <span><strong>Situs Lukisan Cadas Tapuraramo</strong> (cap tangan merah &amp; motif bumerang)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-ocean-turquoise mt-2 shrink-0"></span>
+                  <span><strong>Gua Rafifi</strong> (wajib pemandu lokal, kuota <strong>maks. 5 orang/sesi</strong>)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-ocean-turquoise mt-2 shrink-0"></span>
+                  <span><strong>Telaga Atat Fasisinam</strong> &amp; fenomena migrasi ikan kabusai</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. MENU UTAMA: PAKET TRIP ==================== -->
+    <section id="paket-trip" class="py-16 sm:py-24 bg-ocean-mist border-y border-ocean-aqua scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 sm:mb-12">
+          <div class="max-w-2xl">
+            <span class="inline-block text-xs font-bold uppercase tracking-[0.18em] text-ocean-turquoise mb-3">Pilihan Perjalanan</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-ocean-deep mb-3">
+              Paket Trip Andamata
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base">
+              Pilih paket wisata Andamata sesuai durasi. Rincian aktivitas dan harga tersedia pada kartu paket; konfirmasi jadwal langsung dengan koordinator wisata.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+          <h3 class="font-display text-xl sm:text-2xl font-bold text-ocean-deep">Pilihan Paket Andamata</h3>
+          <button type="button" data-open-package="andamata" class="px-5 py-2.5 rounded-full bg-white border border-ocean-aqua text-ocean-deep hover:bg-ocean-turquoise hover:text-white font-bold text-sm transition-colors">
+            Lihat poster &amp; detail
+          </button>
+        </div>
+        <div id="package-options-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 mb-12"></div>
+
+        <div class="mb-6">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.18em] text-ocean-turquoise mb-2">Rencana Perjalanan</span>
+          <h3 class="font-display text-xl sm:text-2xl font-bold text-ocean-deep">Ekowisata Andamata 1 Hari</h3>
+        </div>
+        <div id="trip-grid" class="grid grid-cols-1 max-w-3xl mx-auto gap-6 sm:gap-8"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. KONTAK PERSON ==================== -->
+    <section id="kontak-person" class="py-16 sm:py-24 bg-ocean-deep text-white relative overflow-hidden scroll-mt-16">
+      <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-ocean-turquoise/20 blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 -left-24 w-96 h-96 rounded-full bg-sand-gold/10 blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.18em] text-sand-gold mb-3">Koordinasi &amp; Pemesanan</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mb-3">Kontak Person Resmi</h2>
+          <p class="text-ocean-aqua/85 text-sm sm:text-base">
+            Hubungi koordinator wisata Andamata untuk menanyakan ketersediaan perahu, jadwal adat, pemandu lokal, dan penawaran paket sesuai jumlah peserta Anda.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Daftar Kontak Person -->
+          <div class="lg:col-span-7 space-y-6">
+            <!-- Koordinator Wisata Andamata -->
+            <div class="p-6 sm:p-7 rounded-3xl bg-white/10 backdrop-blur-md border border-sand-gold/40">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div>
+                  <span class="inline-block px-3 py-1 rounded-full bg-sand-gold/25 text-sand-gold text-[11px] font-bold mb-2">Contoh / Ganti Kontak Admin</span>
+                  <h3 class="text-xl font-bold text-white">Koordinator Wisata Andamata</h3>
+                </div>
+              </div>
+              <p class="text-xs text-amber-200/90 bg-amber-500/10 border border-amber-400/20 rounded-xl px-3.5 py-2.5 mb-5">
+                Catatan untuk pemilik website: Harap ganti nama, nomor WhatsApp, dan email admin di bawah ini dengan kontak pengelola aktif sebelum dipublikasikan.
+              </p>
+
+              <div class="space-y-3">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3.5 rounded-2xl bg-ocean-deep/60 border border-white/10">
+                  <div>
+                    <p class="text-[11px] uppercase tracking-wider text-ocean-aqua/70">WhatsApp (Jam Koordinasi: 08.00 &ndash; 17.00 WIT)</p>
+                    <p class="font-bold text-white tracking-wide">+62 812-4843-7451</p>
+                  </div>
+                  <div class="flex gap-2">
+                    <button type="button" data-open-booking="andamata-1d" class="px-3.5 py-2 rounded-xl bg-sand-gold hover:bg-sand-hover text-ocean-deep hover:text-white font-bold text-xs transition-colors">
+                      Tanya Paket
+                    </button>
+                    <button type="button" data-copy-text="6282238857600" data-copy-msg="Nomor contoh admin disalin (jangan lupa diganti)." class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-ocean-aqua font-semibold text-xs transition-colors">
+                      Salin
+                    </button>
+                  </div>
+                </div>
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3.5 rounded-2xl bg-ocean-deep/60 border border-white/10">
+                  <div>
+                    <p class="text-[11px] uppercase tracking-wider text-ocean-aqua/70">Email Admin</p>
+                    <p class="font-semibold text-white text-sm">info.wisataandamata@gmail.com</p>
+                  </div>
+                  <button type="button" data-copy-text="info.wisataandamata@gmail.com" data-copy-msg="Email contoh admin disalin!" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-ocean-aqua font-semibold text-xs transition-colors w-fit">
+                    Salin
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form Pesan Cepat -->
+          <div class="lg:col-span-5">
+            <div class="p-6 sm:p-8 rounded-3xl bg-white text-ocean-deep shadow-2xl shadow-black/25">
+              <h3 class="font-display text-2xl font-bold mb-1.5">Kirim Pesan Cepat</h3>
+              <p class="text-sm text-slate-600 mb-6">Tulis pertanyaan Anda dan kirim langsung ke WhatsApp kontak person.</p>
+
+              <form id="quick-contact-form" class="space-y-4">
+                <div>
+                  <label for="qc-dest" class="block text-xs font-bold uppercase tracking-wider text-ocean-deep mb-1.5">Destinasi Tujuan</label>
+                  <select id="qc-dest" class="w-full px-4 py-3 rounded-xl bg-ocean-mist border border-ocean-aqua focus:border-ocean-turquoise focus:ring-2 focus:ring-ocean-turquoise/20 outline-none text-sm font-medium">
+                    <option value="Andamata">Kampung Wisata Andamata</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="qc-name" class="block text-xs font-bold uppercase tracking-wider text-ocean-deep mb-1.5">Nama Lengkap</label>
+                  <input id="qc-name" type="text" required placeholder="Contoh: Budi Santoso" class="w-full px-4 py-3 rounded-xl bg-ocean-mist border border-ocean-aqua focus:border-ocean-turquoise focus:ring-2 focus:ring-ocean-turquoise/20 outline-none text-sm" />
+                </div>
+
+                <div>
+                  <label for="qc-msg" class="block text-xs font-bold uppercase tracking-wider text-ocean-deep mb-1.5">Pesan / Pertanyaan</label>
+                  <textarea id="qc-msg" rows="3" required placeholder="Halo, saya ingin menanyakan jadwal perahu &amp; biaya trip untuk..." class="w-full px-4 py-3 rounded-xl bg-ocean-mist border border-ocean-aqua focus:border-ocean-turquoise focus:ring-2 focus:ring-ocean-turquoise/20 outline-none text-sm resize-none"></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-2.5 pt-2">
+                  <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition-colors shadow-md">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.3 1.1-1.8 1.2-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.2 1.1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5.2.6.8 2 .9 2.1.1.1.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.3-.4.5-.2.2-.3.3-.1.6.2.3.8 1.3 1.8 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.2.7-.1.3.1 1.8.8 2.1 1 .3.2.5.2.6.4.1.2.1 1-.1 1.6z"/>
+                    </svg>
+                    Buka WhatsApp
+                  </button>
+                  <button type="button" id="qc-copy-btn" class="px-5 py-3 rounded-xl bg-ocean-aqua hover:bg-ocean-turquoise hover:text-white text-ocean-deep font-bold text-sm transition-colors">
+                    Salin Pesan
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 5. FOOTER MINIMAL ==================== -->
+  <footer class="bg-[#072933] text-ocean-aqua/80 border-t border-white/10 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-white/10">
+        <div class="text-center md:text-left">
+          <p class="text-white font-extrabold tracking-wide text-base">Kampung Wisata Andamata</p>
+          <p class="text-xs text-ocean-aqua/70 mt-1">Portal Promosi Kampung Wisata Andamata &bull; Papua Barat</p>
+        </div>
+        <div class="flex items-center gap-6 text-sm font-semibold">
+          <a href="#paket-trip" class="text-white hover:text-sand-gold transition-colors">Paket Trip</a>
+          <a href="#kontak-person" class="text-white hover:text-sand-gold transition-colors">Kontak Person</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ocean-aqua/65 text-center sm:text-left">
+        <p class="max-w-2xl">
+          <strong>Disclaimer:</strong> Tarif final sewa perahu/paket wisata serta status buka-tutup adat (seperti <em>sasi Kerakera</em>) dapat berubah sewaktu-waktu dan wajib dikonfirmasi langsung ke kontak person atau pengelola lokal sebelum keberangkatan.
+        </p>
+        <p class="shrink-0">&copy; <span id="current-year"></span> Kampung Wisata Andamata. Hak cipta dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP PILL BUTTON ==================== -->
+  <a href="#kontak-person" class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-sand-gold hover:bg-sand-hover text-ocean-deep hover:text-white font-extrabold text-sm shadow-2xl shadow-ocean-deep/40 border border-white/30 transition-all hover:scale-105">
+    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.3 1.1-1.8 1.2-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.2 1.1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5.2.6.8 2 .9 2.1.1.1.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.3-.4.5-.2.2-.3.3-.1.6.2.3.8 1.3 1.8 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.2.7-.1.3.1 1.8.8 2.1 1 .3.2.5.2.6.4.1.2.1 1-.1 1.6z"/>
+    </svg>
+    <span>Tanya Trip</span>
+  </a>
+
+  <!-- ==================== MODAL: FOTO & DETAIL PAKET WISATA ==================== -->
+  <div id="package-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ocean-deep/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="package-modal-title">
+    <div class="animate-modal-in bg-white rounded-3xl max-w-5xl w-full max-h-[92vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-5 sm:px-6 py-4 bg-ocean-deep text-white flex items-center justify-between gap-4 shrink-0">
+        <h3 id="package-modal-title" class="font-display text-xl sm:text-2xl font-bold"></h3>
+        <button type="button" data-close-modal="package-modal" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/25 flex items-center justify-center shrink-0 transition-colors" aria-label="Tutup detail paket">&times;</button>
+      </div>
+      <div class="p-4 sm:p-6 overflow-y-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-8 items-start">
+          <img id="package-modal-image" src="" alt="" class="w-full max-h-[65vh] object-contain rounded-2xl bg-ocean-mist" />
+          <div>
+            <p id="package-modal-description" class="text-sm text-slate-600 leading-relaxed mb-5"></p>
+            <div id="package-modal-trips" class="space-y-4"></div>
+            <p id="package-modal-note" class="mt-5 text-xs text-slate-500"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: DETAIL & ITINERARY ==================== -->
+  <div id="itinerary-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ocean-deep/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="it-title">
+    <div class="animate-modal-in bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-6 py-5 bg-ocean-deep text-white flex items-start justify-between gap-4 shrink-0">
+        <div>
+          <span id="it-badge" class="inline-block px-2.5 py-0.5 rounded-full bg-sand-gold text-ocean-deep text-[11px] font-bold mb-2"></span>
+          <h3 id="it-title" class="font-display text-2xl font-bold"></h3>
+          <p id="it-meta" class="text-xs text-ocean-aqua/85 mt-1"></p>
+        </div>
+        <button type="button" data-close-modal="itinerary-modal" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/25 flex items-center justify-center shrink-0 transition-colors" aria-label="Tutup modal">&times;</button>
+      </div>
+      <div id="it-body" class="p-6 overflow-y-auto space-y-6 text-sm text-slate-700"></div>
+      <div class="px-6 py-4 bg-ocean-mist border-t border-ocean-aqua flex flex-col sm:flex-row items-center justify-between gap-3 shrink-0">
+        <p id="it-price" class="text-xs font-semibold text-ocean-deep text-center sm:text-left"></p>
+        <button type="button" id="it-book-btn" class="w-full sm:w-auto px-6 py-2.5 rounded-full bg-sand-gold hover:bg-sand-hover text-ocean-deep hover:text-white font-bold text-sm transition-colors">
+          Pesan / Tanya Trip
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: PEMESANAN CEPAT ==================== -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ocean-deep/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="bk-title">
+    <div class="animate-modal-in bg-white rounded-3xl max-w-lg w-full max-h-[92vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-6 py-5 bg-ocean-deep text-white flex items-center justify-between shrink-0">
+        <div>
+          <h3 id="bk-title" class="font-display text-xl font-bold">Pesan / Tanya Trip</h3>
+          <p class="text-xs text-ocean-aqua/80 mt-0.5">Terhubung langsung ke WhatsApp kontak person</p>
+        </div>
+        <button type="button" data-close-modal="booking-modal" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/25 flex items-center justify-center transition-colors" aria-label="Tutup modal">&times;</button>
+      </div>
+      <form id="booking-form" class="p-6 overflow-y-auto space-y-4">
+        <div>
+          <label for="bk-package" class="block text-xs font-bold uppercase tracking-wider text-ocean-deep mb-1.5">Pilih Paket Trip</label>
+          <select id="bk-package" class="w-full px-4 py-2.5 rounded-xl bg-ocean-mist border border-ocean-aqua focus:border-ocean-turquoise outline-none text-sm font-medium"></select>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="bk-date" class="block text-xs font-bold uppercase tracking-wider text-ocean-deep mb-1.5">Rencana Tanggal</label>
+            <input id="bk-date" type="date" required class="w-full px-4 py-2.5 rounded-xl bg-ocean-mist border border-ocean-aqua focus:border-ocean-turquoise outline-none text-sm" />
+          </div>
+          <div>
+            <label for="bk-pax" class="block text-xs font-bold uppercase tracking-wider text-ocean-deep mb-1.5">Jumlah Peserta</label>
+            <input id="bk-pax" type="number" min="1" max="50" value="2" required class="w-full px-4 py-2.5 rounded-xl bg-ocean-mist border border-ocean-aqua focus:border-ocean-turquoise outline-none text-sm" />
+          </div>
+        </div>
+
+        <!-- Peringatan Validasi Kuota Gua Rafifi -->
+        <div id="rafifi-warning" class="hidden p-3.5 rounded-xl bg-amber-50 border border-amber-300 text-amber-900 text-xs leading-relaxed">
+          <strong>Perhatian Kuota Gua Rafifi:</strong> Kunjungan ke dalam Gua Rafifi dibatasi <strong>maksimal 5 orang sekali masuk</strong>. Karena peserta Anda lebih dari 5 orang, mohon siap dibagi menjadi beberapa kelompok bergantian bersama pemandu lokal.
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="bk-name" class="block text-xs font-bold uppercase tracking-wider text-ocean-deep mb-1.5">Nama Lengkap</label>
+            <input id="bk-name" type="text" required placeholder="Nama Anda" class="w-full px-4 py-2.5 rounded-xl bg-ocean-mist border border-ocean-aqua focus:border-ocean-turquoise outline-none text-sm" />
+          </div>
+          <div>
+            <label for="bk-city" class="block text-xs font-bold uppercase tracking-wider text-ocean-deep mb-1.5">Asal Kota</label>
+            <input id="bk-city" type="text" required placeholder="Contoh: Jakarta / Makassar" class="w-full px-4 py-2.5 rounded-xl bg-ocean-mist border border-ocean-aqua focus:border-ocean-turquoise outline-none text-sm" />
+          </div>
+        </div>
+
+        <div class="pt-2 flex flex-col sm:flex-row gap-2.5">
+          <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition-colors shadow-md">
+            Kirim via WhatsApp
+          </button>
+          <button type="button" id="bk-copy-btn" class="px-5 py-3 rounded-xl bg-ocean-aqua hover:bg-ocean-turquoise hover:text-white text-ocean-deep font-bold text-sm transition-colors">
+            Salin Pesan
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="fixed bottom-20 sm:bottom-6 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 transition-all duration-300 translate-y-3" role="status" aria-live="polite">
+    <div class="px-5 py-3 rounded-full bg-ocean-deep text-white text-xs sm:text-sm font-semibold shadow-2xl border border-sand-gold/40 flex items-center gap-2 whitespace-nowrap">
+      <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+      <span id="toast-text">Teks berhasil disalin!</span>
+    </div>
+  </div>
+
+  <!-- Script Utama -->
+  <script src="js/script.js"></script>
+</body>
+</html>
